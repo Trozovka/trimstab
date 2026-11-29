@@ -1,0 +1,30 @@
+# Loadbook: draft survey, trim and stability for bulk carriers
+
+Downloads for **Loadbook**, Windows software (Android coming) for Chief Officers and Masters of bulk carriers. Website and guide: https://trozovka.github.io/loadbook/
+
+## Download
+
+Windows 10 / 11: see **Releases** on the right, file `Loadbook-Setup-x.y.z.exe`. Double-click to install. Windows may show "Windows protected your PC" because the installer is new; press **More info**, then **Run anyway**.
+
+## What it does
+
+- **Draft survey**, initial and final: corrections to the perpendiculars, quarter mean, first and second trim corrections, density correction, deductibles, constant, cargo figure. Every line of the working is shown for the surveyor.
+- **Trimming**: tonnes for each of any two holds to finish at the target trim; final drafts after loading or discharging anywhere; target draft for the draft check (with belt error).
+- **Arrival drafts**: consumption on passage from the tanks chosen, ballast changes, arrival water density, draft limit.
+- **Stability (GM)**: KG, free surface, GM against the IMO minimum, rolling period.
+- **Unit converter**: metric and long tons, stowage factor (m³/mt and ft³/LT), volume, density.
+
+## Principles
+
+1. **Textbook formulas only.** Barrass & Derrett, *Ship Stability for Masters and Mates*; the UNECE draught survey code; the IMO Intact Stability and Grain Codes. Ship-shaped methods, never box-ship shortcuts.
+2. **The ship's booklet first.** The officer enters the ship once from the approved stability booklet. Loadbook interpolates every hydrostatic value instead of reading the nearest row.
+3. **Stop input mistakes before they become cargo claims.** Port and starboard difference, unusual hog or sag, impossible densities and a negative constant are flagged next to the figure. A pasted hydrostatic table is checked for duplicate drafts, displacement that does not rise, and LCB/LCF signs that cannot both be right. The last check catches a minus sign hidden by a spreadsheet cell format.
+4. **Show the working.** Calculated drafts to five decimals; every correction listed so it can be checked line by line against the surveyor's sheet.
+5. **Offline at sea.** Everything works without internet. Ship data stays on the computer.
+6. **A cross-check.** The class-approved loading computer and the approved booklets remain the official tools.
+
+## Licence
+
+The free version includes the draft survey, stability (GM) and the unit converter. Trimming, arrival drafts, grain forms and Excel paste need a Premium licence, bought on the website. The source code is not public.
+
+By Capt. John Winsome Munar, Master Mariner.
