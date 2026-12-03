@@ -1,6 +1,6 @@
 # TrimStab: draft survey, trim and stability for bulk carriers
 
-Downloads for **TrimStab**, Windows software (Android coming) for Chief Officers and Masters of bulk carriers. Website and guide: https://trozovka.github.io/trimstab/
+Downloads for **TrimStab**, Windows software (Android coming) for Chief Officers and Masters of bulk carriers. Website and guide: https://captainmunar.com/trimstab/
 
 ---
 
@@ -52,6 +52,6 @@ The source code is private; this repository holds the installers only.
 
 The free version includes the draft survey, stability (GM) and the unit converter. Trimming, arrival drafts, grain forms and Excel paste need TrimStab Pro (USD 20, one payment), bought on the website. The source code is not public.
 
-By John Winsome Munar, Master Mariner. TrimStab was called Loadbook before version 1.2.0. Sister app: PassPlan (passage planning and bridge calculations).
+By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka). TrimStab was called Loadbook before version 1.2.0. Sister app: PassPlan (passage planning and bridge calculations).
 
 Keywords: draft survey software, trim and stability, bulk carrier, hydrostatic table, ship's constant, cargo calculation, Chief Officer, offline, Windows, Android, Flutter.
