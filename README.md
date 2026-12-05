@@ -1,6 +1,6 @@
 # TrimStab: draft survey, trim and stability for bulk carriers
 
-Downloads for **TrimStab**, Windows software (Android coming) for Chief Officers and Masters of bulk carriers. Website and guide: https://captainmunar.com/trimstab/
+**TrimStab**, open-source Windows software (Android coming) for Chief Officers and Masters of bulk carriers. Website and guide: https://captainmunar.com/trimstab/
 
 ---
 
@@ -37,7 +37,17 @@ Windows 10 / 11: see **Releases** on the right, file `TrimStab-Setup-x.y.z.exe`.
 
 ## For developers
 
-The source code is private; this repository holds the installers only.
+The whole source code of the app is in this repository: `core/` holds the calculations (pure Dart, no user interface) and `app/` holds the Flutter app. The installers are under **Releases**.
+
+```bash
+cd core && dart pub get && dart test      # the calculations
+cd ../app && flutter pub get && flutter test
+flutter build windows                     # or: flutter build apk
+```
+
+Some of my tests compare the results with survey workbooks and passage plans from real ships. Those tests and their data files are ships' own documents, so they are not in this repository. The tests here run on their own.
+
+The licence server is not part of this repository.
 
 - **Built with** Flutter (Dart) for Windows and Android from one code base. The calculations are a separate pure-Dart package with no user interface in it, so every formula is tested on its own.
 - **Tests:** more than 230 automated tests. The draft survey, trimming and stability results are checked against three real surveys from the author's own ships, a Supramax and a Capesize.
@@ -50,8 +60,22 @@ The source code is private; this repository holds the installers only.
 
 ## Licence
 
-The free version includes the draft survey, stability (GM) and the unit converter. Trimming, arrival drafts, grain forms and Excel paste need TrimStab Pro (USD 20, one payment), bought on the website. The source code is not public.
+Free: the draft survey, stability (GM) and the unit converter. The Pro unlock (USD 20, one payment, on [captainmunar.com](https://captainmunar.com/trimstab/)) adds trimming, arrival drafts, grain forms and Excel paste.
+
+The code is under the GNU General Public License, version 3. See [LICENSE](LICENSE) for the full text.
+
+```
+Copyright (c) 2026 John Winsome Munar
+```
+
+In plain words: you may read, build, change and share this code. If you pass on or publish a changed version,
+you must publish your source code under the same licence and keep the copyright notice above.
+
+**Name and icon.** The licence covers the code. The name "TrimStab" and the app icon are not part of it.
+A changed version must use its own name and its own icon, so users can tell it from the original.
+
+Third-party parts keep their own licences: the IBM Plex fonts (SIL Open Font License, `app/assets/fonts/OFL.txt`).
 
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka). TrimStab was called Loadbook before version 1.2.0. Sister app: PassPlan (passage planning and bridge calculations).
 
-Keywords: draft survey software, trim and stability, bulk carrier, hydrostatic table, ship's constant, cargo calculation, Chief Officer, offline, Windows, Android, Flutter.
+Keywords: draft survey software, trim and stability, bulk carrier, hydrostatic table, ship's constant, cargo calculation, Chief Officer, offline, Windows, Android, Flutter, open source, GPLv3.
