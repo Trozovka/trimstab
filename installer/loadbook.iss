@@ -1,6 +1,6 @@
 ; TrimStab Windows installer (Inno Setup 6). Build: ISCC.exe loadbook.iss
 #define AppName "TrimStab"
-#define AppVersion "1.3.0"
+#define AppVersion "1.3.1"
 #define Publisher "John Winsome Munar"
 #define Src "..\app\build\windows\x64\runner\Release"
 
