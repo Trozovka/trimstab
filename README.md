@@ -1,14 +1,30 @@
 # TrimStab: draft survey, trim and stability for bulk carriers
 
-**TrimStab**, open-source Windows software (Android coming) for Chief Officers and Masters of bulk carriers. Website and guide: https://captainmunar.com/trimstab/
+**TrimStab**, Windows software for Chief Officers and Masters of bulk carriers. Website and guide: https://captainmunar.com/trimstab/
+
+This repository is the download page: the installers are under **Releases**.
+
+**Newest version: 1.4.0** (December 2026).
 
 ---
 
 ## For seafarers
 
-### Download
+### Download and install
 
-Windows 10 / 11: see **Releases** on the right, file `TrimStab-Setup-x.y.z.exe`. Double-click to install. Windows may show "Windows protected your PC" because the installer is new; press **More info**, then **Run anyway**.
+Windows 10 / 11: open **Releases** on the right and take `TrimStab-Setup-1.4.0.exe`. Double-click to install. Windows may show "Windows protected your PC" because the installer is new; press **More info**, then **Run anyway**.
+
+Install it over your old version. Your ships, settings and Pro stay; nothing to enter again. The file `SHA256.txt` next to the installer lets you check the download.
+
+### New in 1.4.0
+
+- **One computer per key.** To move Pro to a new computer, enter your key on the new computer; TrimStab asks before it moves it. You can do this yourself up to 3 times in 12 months, at least 30 days apart. "Move to another computer" on the old computer (Settings, Licence) still works. Keys bought before this version keep their two computers.
+- **12 months offline.** Pro works without internet for 12 months. From 60 days before the end, Settings, Licence shows a quiet reminder to go online once.
+- **Lost your key?** A line under the key box opens the website page that sends your key again by email.
+- **Printouts carry the licence number, no name.** The foot of the PDF report shows the program, version and licence number only. No name and no email.
+- When online, TrimStab checks once a day that the licence is still active. It sends only the key and a scrambled code made from the computer's ID. It never stops your work.
+
+No calculation was changed.
 
 ### How to use
 
@@ -35,47 +51,22 @@ Windows 10 / 11: see **Releases** on the right, file `TrimStab-Setup-x.y.z.exe`.
 
 ---
 
-## For developers
+## Source code and licence
 
-The whole source code of the app is in this repository: `core/` holds the calculations (pure Dart, no user interface) and `app/` holds the Flutter app. The installers are under **Releases**.
+The source code of TrimStab **up to version 1.3.1** is in this repository (the `app/`, `core/` and `installer/` folders and their history) under the GNU General Public License, version 3. That stays so: you may still read, build, change and share that code under the GPLv3. A changed version must use its own name and its own icon. The name "TrimStab" and the app icon are not part of the licence.
 
-```bash
-cd core && dart pub get && dart test      # the calculations
-cd ../app && flutter pub get && flutter test
-flutter build windows                     # or: flutter build apk
-```
-
-Some of my tests compare the results with survey workbooks and passage plans from real ships. Those tests and their data files are ships' own documents, so they are not in this repository. The tests here run on their own.
-
-The licence server is not part of this repository.
-
-- **Built with** Flutter (Dart) for Windows and Android from one code base. The calculations are a separate pure-Dart package with no user interface in it, so every formula is tested on its own.
-- **Tests:** more than 230 automated tests. The draft survey, trimming and stability results are checked against three real surveys from the author's own ships, a Supramax and a Capesize.
-- **Hydrostatic table checks:** duplicate drafts and non-rising displacement are refused; LCB and LCF are checked against each other by integration (LCB x displacement must equal the running sum of LCF x each slice of displacement), which finds a lost minus sign.
-- **Interpolation** is linear between table rows; the second trim correction uses MCTC 0.5 m above and below the quarter mean.
-- **Licences** are signed tokens (Ed25519) checked offline; the app needs internet once to activate.
-- **Open-source parts by the same author:** [seafarer-route](https://github.com/Trozovka/seafarer-route) (sea route finder, Rust) and [seafarer-ais](https://github.com/Trozovka/seafarer-ais) (AIS decoder, Rust).
-
----
-
-## Licence
-
-Free: the draft survey, stability (GM) and the unit converter. The Pro unlock (USD 20, one payment, on [captainmunar.com](https://captainmunar.com/trimstab/)) adds trimming, arrival drafts, grain forms and Excel paste.
-
-The code is under the GNU General Public License, version 3. See [LICENSE](LICENSE) for the full text.
+**From version 1.4.0, TrimStab is not open source.** The installers are free to download; the Pro unlock is sold on [captainmunar.com](https://captainmunar.com/trimstab/). The folders here are the 1.3.1 source, not the source of the newest installer.
 
 ```
 Copyright (c) 2026 John Winsome Munar
 ```
 
-In plain words: you may read, build, change and share this code. If you pass on or publish a changed version,
-you must publish your source code under the same licence and keep the copyright notice above.
+Third-party parts keep their own licences: the IBM Plex fonts (SIL Open Font License), and the open-source packages listed inside the program (Settings, About, View licenses).
 
-**Name and icon.** The licence covers the code. The name "TrimStab" and the app icon are not part of it.
-A changed version must use its own name and its own icon, so users can tell it from the original.
+Free: the draft survey, stability (GM) and the unit converter. Pro adds trimming, arrival drafts, grain forms, Excel paste and the PDF report.
 
-Third-party parts keep their own licences: the IBM Plex fonts (SIL Open Font License, `app/assets/fonts/OFL.txt`).
+Questions: hello@captainmunar.com
 
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka). TrimStab was called Loadbook before version 1.2.0. Sister app: PassPlan (passage planning and bridge calculations).
 
-Keywords: draft survey software, trim and stability, bulk carrier, hydrostatic table, ship's constant, cargo calculation, Chief Officer, offline, Windows, Android, Flutter, open source, GPLv3.
+Keywords: draft survey software, trim and stability, bulk carrier, hydrostatic table, ship's constant, cargo calculation, Chief Officer, offline, Windows.
