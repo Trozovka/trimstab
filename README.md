@@ -40,6 +40,11 @@ No calculation was changed.
 - **Stability (GM)**: KG, free surface, GM against the IMO minimum, rolling period.
 - **Unit converter**: metric and long tons, stowage factor (m³/mt and ft³/LT), volume, density.
 
+### What it does not do, on purpose
+No shear force, bending moment or hull deflection. Those need the ship's approved strength data and belong to the class-approved loading instrument (SOLAS XII/11, approved per ship with endorsed test conditions). A figure from anything else cannot be defended after an incident, and the responsibility stays with the Master. Same reasoning: no trimming "with deflection", no automatic trim, no loading sequence. TrimStab is an aid to the officer, not a loading instrument.
+
+Design rationale: [Why TrimStab will not draw you a bending moment curve](https://captainmunar.com/why-trimstab-has-no-bending-moment.html).
+
 ### Principles
 
 1. **Textbook formulas only.** Barrass & Derrett, *Ship Stability for Masters and Mates*; the UNECE draught survey code; the IMO Intact Stability and Grain Codes. Ship-shaped methods, never box-ship shortcuts.
