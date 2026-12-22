@@ -4,11 +4,11 @@
 
 This repository is the download page: the installers are under **Releases**.
 
-**Newest version: 1.4.0** (December 2026).
+**Newest version: 1.5.0** (December 2026).
 
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka). TrimStab was called Loadbook before version 1.2.0. Sister app: PassPlan (passage planning and bridge calculations).
 
-Keywords: draft survey software, trim and stability, bulk carrier, hydrostatic table, ship's constant, cargo calculation, Chief Officer, offline, Windows.
+Keywords: draft survey software, trim and stability, bulk carrier, hydrostatic table, ship's constant, cargo calculation, grain stability, NCB Form 7, AMSA 226, dock water allowance, air draft, Chief Officer, offline, Windows.
 
 ---
 
@@ -16,7 +16,7 @@ Keywords: draft survey software, trim and stability, bulk carrier, hydrostatic t
 
 ### Download and install
 
-Windows 10 / 11: open **Releases** on the right and take `TrimStab-Setup-1.4.0.exe`. Double-click to install. Windows may show "Windows protected your PC" because the installer is new; press **More info**, then **Run anyway**.
+Windows 10 / 11: open **Releases** on the right and take `TrimStab-Setup-1.5.0.exe`. Double-click to install. Windows may show "Windows protected your PC" because the installer is new; press **More info**, then **Run anyway**.
 
 Install it over your old version. Your ships, settings and Pro stay; nothing to enter again. The file `SHA256.txt` next to the installer lets you check the download.
 
@@ -24,19 +24,23 @@ Questions: hello@captainmunar.com
 
 ### How to use
 
-1. Install and open TrimStab. Press "Open the sample ship" to try every tool with a filled example.
-2. Add your own ship once from the stability booklet: main details, hydrostatic table, holds, tanks. It is saved; the "Saved ships" list switches ship with one click.
+1. Install and open TrimStab. It opens with a sample ship, so you can try every tool with a filled example.
+2. Add your own ship once from the stability booklet: main details, hydrostatic table, holds, tanks. On the Ship page press Add ship, or add the ship from the blank ship form in Excel. It is saved; Open saved ship switches ship.
 3. Open a tool, type the figures, read the result and the working below it.
 
 ### What it does
 
-- **Draft survey**, initial and final: corrections to the perpendiculars, quarter mean, first and second trim corrections, density correction, deductibles, constant, cargo figure.
-- **Trimming**: tonnes for each of any two holds to finish at the target trim; final drafts after loading or discharging anywhere; target draft for the draft check (with belt error).
+- **Draft survey**, initial, intermediate and final: corrections to the perpendiculars, quarter mean, first and second trim corrections, list correction, density correction, deductibles, constant, cargo figure. Second aft mark and keel plate thickness allowed for. Each survey prints on its own.
+- **Trimming**: final trimming in two holds by tonnage or from a required draft at the midship marks, a third hold already fixed, drafts after each pour; change of draft; target draft for the draft check (with belt error and sag expected).
+- **Cargo intake**: cargo to the limiting draft, shared hold by hold.
 - **Arrival drafts**: consumption on passage from the tanks chosen, ballast changes, arrival water density, draft limit.
-- **Stability (GM)**: KG, free surface, GM against the IMO minimum, rolling period.
+- **Grain stability**: the calculation guide for NCB Form 7 (with addendum 7-2) and AMSA 226, or the Grain Code; includes the condition of A 10.4, in force 1 January 2026. Worksheet as Excel, printout as PDF.
+- **Stability (GM)**: KG, free surface, GM against the IMO minimum, rolling period. **List**: weight or ballast to move across.
+- **Dock water allowance, air draft, ballast, ship's constant history, hydrostatics.**
+- **Ship in Excel**: save the ship, add a ship from Excel, blank ship form. **Backup and restore.**
 - **Unit converter**: metric and long tons, stowage factor (m³/mt and ft³/LT), volume, density.
 
-Free: the draft survey, stability (GM) and the unit converter. Pro adds trimming, arrival drafts, grain forms, Excel paste and the PDF report.
+Free: the draft survey, stability (GM), list, dock water allowance, air draft, ballast, constant history, hydrostatics, ship in Excel and the unit converter. Pro adds trimming, cargo intake, arrival drafts, grain stability, Excel paste of the hydrostatic table, the full PDF report and Backup everything.
 
 ### What it does not do, on purpose
 No shear force, bending moment or hull deflection. Those need the ship's approved strength data and belong to the class-approved loading instrument (SOLAS XII/11, approved per ship with endorsed test conditions). A figure from anything else cannot be defended after an incident, and the responsibility stays with the Master. Same reasoning: no trimming "with deflection", no automatic trim, no loading sequence. TrimStab is an aid to the officer, not a loading instrument.
@@ -51,6 +55,19 @@ Design rationale: [Why TrimStab will not draw you a bending moment curve](https:
 4. **Show the working.** Calculated drafts to five decimals; every correction listed so it can be checked line by line against the surveyor's sheet.
 5. **Offline at sea.** Everything works without internet. Ship data stays on the computer.
 6. **A cross-check.** The class-approved loading computer and the approved booklets remain the official tools.
+
+### New in 1.5.0
+
+- **Grain stability (Pro).** The calculation guide for the paper forms: NCB Form 7 with addendum 7-2, AMSA 226, or the Grain Code for another country. Type the figures from your grain loading manual; TrimStab does the arithmetic, shows the working and names the box of the form where each answer goes. It includes the Grain Code condition in force since 1 January 2026 (A 10.4: partly filled in way of the hatch opening, ends untrimmed). Worksheet as Excel, printout as PDF. The official form you fill yourself.
+- **Draft survey.** Intermediate surveys. A list correction line, so the printed working adds up on a listed ship. A second set of aft marks. Keel plate thickness for a moulded hydrostatic table. Each survey prints on its own, with every reading and two signature lines.
+- **Trimming (Pro).** Final trimming by tonnage or from a required draft at the midship marks, with an optional third hold whose tonnage is already fixed and the drafts after each pour. Change of draft on its own page.
+- **New tools.** List, dock water allowance (FWA and DWA), air draft, ballast, ship's constant history, and cargo intake hold by hold (Pro) with the sag you expect.
+- **Ship in Excel.** Save the ship to an Excel workbook, add a ship from Excel, blank ship form, ship data as PDF.
+- **Hydrostatic table.** LCB and KM may be left empty; a tool that needs them says so.
+- **Backup everything (Pro) and Restore.**
+- **New version notice.** Once a day at start, with internet, TrimStab tells you when a new version is available and what changed. It sends nothing but the question. Switch in Settings.
+- **Move Pro when the old computer is lost.** Type your key on the new computer and a 6-digit code goes to the email you bought with. If the computer clock is set back more than 48 hours, Pro pauses until the date is right.
+- New look with Day and Night screens, a sample ship to practise on, and a new program icon.
 
 ### New in 1.4.0
 
