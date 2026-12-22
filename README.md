@@ -4,7 +4,7 @@
 
 This repository is the download page: the installers are under **Releases**.
 
-**Newest version: 1.5.0** (December 2026).
+**Newest version: 1.5.1** (December 2026).
 
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka). TrimStab was called Loadbook before version 1.2.0. Sister app: PassPlan (passage planning and bridge calculations).
 
@@ -16,7 +16,7 @@ Keywords: draft survey software, trim and stability, bulk carrier, hydrostatic t
 
 ### Download and install
 
-Windows 10 / 11: open **Releases** on the right and take `TrimStab-Setup-1.5.0.exe`. Double-click to install. Windows may show "Windows protected your PC" because the installer is new; press **More info**, then **Run anyway**.
+Windows 10 / 11: open **Releases** on the right and take `TrimStab-Setup-1.5.1.exe`. Double-click to install. Windows may show "Windows protected your PC" because the installer is new; press **More info**, then **Run anyway**.
 
 Install it over your old version. Your ships, settings and Pro stay; nothing to enter again. The file `SHA256.txt` next to the installer lets you check the download.
 
