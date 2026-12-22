@@ -81,6 +81,16 @@ No calculation was changed.
 
 ---
 
+## Tests
+
+![TrimStab tests by area](docs/test-report/test-report.svg)
+
+Every calculation in TrimStab is checked by tests: the draft survey, trimming and pours, stability and list, grain, water and drafts, and reading and saving ship data.
+
+- Full report, with each textbook example and TrimStab's figure: [TEST-REPORT.md](docs/test-report/TEST-REPORT.md)
+
+TrimStab reproduces seven draft surveys from three Chief Officers' own workbooks for two ships to within 0.7 mt of their displacement figures. Those tests hold the ships' data, so they stay private.
+
 ## Source code and licence
 
 The source code of TrimStab **up to version 1.3.1** is in this repository (the `app/`, `core/` and `installer/` folders and their history) under the GNU General Public License, version 3. That stays so: you may still read, build, change and share that code under the GPLv3. A changed version must use its own name and its own icon. The name "TrimStab" and the app icon are not part of the licence.
