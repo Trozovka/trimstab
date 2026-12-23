@@ -4,7 +4,7 @@
 
 This repository is the download page: the installers are under **Releases**.
 
-**Newest version: 1.5.1** (December 2026).
+**Newest version: 1.6.0** (December 2026).
 
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka). TrimStab was called Loadbook before version 1.2.0. Sister app: PassPlan (passage planning and bridge calculations).
 
@@ -16,7 +16,7 @@ Keywords: draft survey software, trim and stability, bulk carrier, hydrostatic t
 
 ### Download and install
 
-Windows 10 / 11: open **Releases** on the right and take `TrimStab-Setup-1.5.1.exe`. Double-click to install. Windows may show "Windows protected your PC" because the installer is new; press **More info**, then **Run anyway**.
+Windows 10 / 11: open **Releases** on the right and take `TrimStab-Setup-1.6.0.exe`. Double-click to install. Windows may show "Windows protected your PC" because the installer is new; press **More info**, then **Run anyway**.
 
 Install it over your old version. Your ships, settings and Pro stay; nothing to enter again. The file `SHA256.txt` next to the installer lets you check the download.
 
@@ -35,12 +35,12 @@ Questions: hello@captainmunar.com
 - **Cargo intake**: cargo to the limiting draft, shared hold by hold.
 - **Arrival drafts**: consumption on passage from the tanks chosen, ballast changes, arrival water density, draft limit.
 - **Grain stability**: the calculation guide for NCB Form 7 (with addendum 7-2) and AMSA 226, or the Grain Code; includes the condition of A 10.4, in force 1 January 2026. Worksheet as Excel, printout as PDF.
-- **Stability (GM)**: KG, free surface, GM against the IMO minimum, rolling period. **List**: weight or ballast to move across.
+- **Stability (GM) (Pro)**: KG, free surface, GM against the IMO minimum, rolling period. **List**: weight or ballast to move across.
 - **Dock water allowance, air draft, ballast, ship's constant history, hydrostatics.**
 - **Ship in Excel**: save the ship, add a ship from Excel, blank ship form. **Backup and restore.**
 - **Unit converter**: metric and long tons, stowage factor (m³/mt and ft³/LT), volume, density.
 
-Free: the draft survey, stability (GM), list, dock water allowance, air draft, ballast, constant history, hydrostatics, ship in Excel and the unit converter. Pro adds trimming, cargo intake, arrival drafts, grain stability, Excel paste of the hydrostatic table, the full PDF report and Backup everything.
+Free, on the screen: the draft survey (initial and final, the cargo figure and the full working), list, dock water allowance, air draft, hydrostatics and the unit converter; one ship of your own typed by hand, the sample ship, Save this ship to Excel, the blank ship form, and Restore. Pro adds stability (GM), ballast, constant history, trimming, cargo intake, arrival drafts, bunker ROB, grain stability, intermediate surveys, saved survey records, Compare with surveyor, every Print and Save as PDF, Add a ship from Excel, Excel paste of the hydrostatic table and Backup everything.
 
 ### What it does not do, on purpose
 No shear force, bending moment or hull deflection. Those need the ship's approved strength data and belong to the class-approved loading instrument (SOLAS XII/11, approved per ship with endorsed test conditions). A figure from anything else cannot be defended after an incident, and the responsibility stays with the Master. Same reasoning: no trimming "with deflection", no automatic trim, no loading sequence. TrimStab is an aid to the officer, not a loading instrument.
@@ -55,6 +55,12 @@ Design rationale: [Why TrimStab will not draw you a bending moment curve](https:
 4. **Show the working.** Calculated drafts to five decimals; every correction listed so it can be checked line by line against the surveyor's sheet.
 5. **Offline at sea.** Everything works without internet. Ship data stays on the computer.
 6. **A cross-check.** The class-approved loading computer and the approved booklets remain the official tools.
+
+### New in 1.6.0
+- **Bunker ROB (Pro).** Fuel and fresh water on board after every port and passage, from your own daily consumption. Inside an emission control area it gives the LSMGO needed.
+- **Grain figures printed into your own NCB or AMSA form file (Pro).**
+- **Free and Pro sorted anew.** Now part of Pro: Stability (GM), Ballast, Ship's constant history, intermediate surveys, saved survey records, Compare with surveyor, every Print and Save as PDF, Add a ship from Excel. Nothing is lost: what you typed or saved opens again with Pro. With Pro nothing changes.
+- Corrections: the keel plate thickness box opens empty; grain KG shown with two decimals at least.
 
 ### New in 1.5.0
 
