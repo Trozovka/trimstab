@@ -1,8 +1,8 @@
-# TrimStab 1.5.1: tests
+# TrimStab 1.6.0: tests
 
-Run 2026-12-22 (UTC), commit 8bfdb48.
+Run 2026-12-23 (UTC), commit d44364f.
 
-**975 tests: 974 passed, 0 failed, 1 skipped.** They are run before every release; a release goes out only when none fails. 642 of them hold no ship's data. The other 333 check TrimStab against real ships' tables and surveys, and those data stay private.
+**1050 tests: 1049 passed, 0 failed, 1 skipped.** They are run before every release; a release goes out only when none fails. 717 of them hold no ship's data. The other 333 check TrimStab against real ships' tables and surveys, and those data stay private.
 
 TrimStab's source is not published, so the tests cannot be run outside. What can be checked by anyone: the textbook worked examples below, each with the book's figure and TrimStab's, by hand with a calculator.
 
@@ -10,14 +10,14 @@ TrimStab's source is not published, so the tests cannot be run outside. What can
 
 | Area | Tests | Passed | Failed | Skipped | No ship's data | Real ships' data |
 |---|---:|---:|---:|---:|---:|---:|
-| Draft survey | 230 | 230 | 0 | 0 | 40 | 190 |
+| Draft survey | 242 | 242 | 0 | 0 | 52 | 190 |
 | Trim and pours | 70 | 70 | 0 | 0 | 47 | 23 |
 | Stability and list | 14 | 14 | 0 | 0 | 7 | 7 |
-| Grain | 179 | 179 | 0 | 0 | 176 | 3 |
-| Water and drafts | 33 | 33 | 0 | 0 | 30 | 3 |
+| Grain | 226 | 226 | 0 | 0 | 223 | 3 |
+| Water and drafts | 35 | 35 | 0 | 0 | 32 | 3 |
 | Ship data and Excel | 131 | 131 | 0 | 0 | 68 | 63 |
-| Screens and printouts | 318 | 317 | 0 | 1 | 274 | 44 |
-| **All** | **975** | **974** | **0** | **1** | **642** | **333** |
+| Screens and printouts | 332 | 331 | 0 | 1 | 288 | 44 |
+| **All** | **1050** | **1049** | **0** | **1** | **717** | **333** |
 
 ## Worked examples reproduced
 
