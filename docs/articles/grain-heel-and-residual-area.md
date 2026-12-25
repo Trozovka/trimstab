@@ -100,4 +100,4 @@ The figures go to their boxes on the NCB form, the AMSA form or the Grain Code s
 
 If a figure looks wrong, write to hello@captainmunar.com.
 
-captainmunar.com/trimstab/
+captainmunar.com/trim-and-stability-calculator/

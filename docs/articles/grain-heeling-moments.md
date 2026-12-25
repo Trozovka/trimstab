@@ -119,4 +119,4 @@ Each answer names its box on the form. The whole working can be saved as an Exce
 
 If a figure looks wrong, write to hello@captainmunar.com.
 
-captainmunar.com/trimstab/
+captainmunar.com/trim-and-stability-calculator/

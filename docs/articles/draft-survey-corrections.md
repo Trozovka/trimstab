@@ -119,4 +119,4 @@ It flags the traps beside the figure: a large port and starboard difference, an 
 
 TrimStab is a second opinion. The approved tables, the approved loading computer and the officer's judgment come first. If a figure looks wrong, write to hello@captainmunar.com.
 
-captainmunar.com/trimstab/
+captainmunar.com/trim-and-stability-calculator/

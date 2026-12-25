@@ -106,4 +106,4 @@ When there is no usable answer it says so in plain words and gives no figure: tw
 
 If a figure looks wrong, write to hello@captainmunar.com.
 
-captainmunar.com/trimstab/
+captainmunar.com/trim-and-stability-calculator/

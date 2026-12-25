@@ -4,7 +4,7 @@
 
 This repository is the download page: the installers are under **Releases**.
 
-**Newest version: 1.6.0** (December 2026).
+**Newest version: 1.6.1** (December 2026).
 
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka). TrimStab was called Loadbook before version 1.2.0. Sister app: PassPlan (passage planning and bridge calculations).
 
@@ -16,7 +16,7 @@ Keywords: draft survey software, trim and stability, bulk carrier, hydrostatic t
 
 ### Download and install
 
-Windows 10 / 11: open **Releases** on the right and take `TrimStab-Setup-1.6.0.exe`. Double-click to install. Windows may show "Windows protected your PC" because the installer is new; press **More info**, then **Run anyway**.
+Windows 10 / 11: open **Releases** on the right and take `TrimStab-Setup-1.6.1.exe`. Double-click to install. Windows may show "Windows protected your PC" because the installer is new; press **More info**, then **Run anyway**.
 
 Install it over your old version. Your ships, settings and Pro stay; nothing to enter again. The file `SHA256.txt` next to the installer lets you check the download.
 
@@ -55,6 +55,10 @@ Design rationale: [Why TrimStab will not draw you a bending moment curve](https:
 4. **Show the working.** Calculated drafts to five decimals; every correction listed so it can be checked line by line against the surveyor's sheet.
 5. **Offline at sea.** Everything works without internet. Ship data stays on the computer.
 6. **A cross-check.** The class-approved loading computer and the approved booklets remain the official tools.
+
+### New in 1.6.1
+- **Trim after a large weight is worked on the whole condition**, with the hydrostatics of the final draft: Cargo intake "For a trim", Trimming "Change of draft" and Arrival drafts.
+- Cargo intake waits for every box and names a draft over the limit. Grain in feet and long tons follows the units. Bunker ROB takes the changeover gas oil off the LSMGO on board.
 
 ### New in 1.6.0
 - **Bunker ROB (Pro).** Fuel and fresh water on board after every port and passage, from your own daily consumption. Inside an emission control area it gives the LSMGO needed.
@@ -101,7 +105,7 @@ TrimStab reproduces seven draft surveys from three Chief Officers' own workbooks
 
 ## Source code and licence
 
-The source code of TrimStab **up to version 1.3.1** is in this repository (the `app/`, `core/` and `installer/` folders and their history) under the GNU General Public License, version 3. That stays so: you may still read, build, change and share that code under the GPLv3. A changed version must use its own name and its own icon. The name "TrimStab" and the app icon are not part of the licence.
+The source code of TrimStab **up to version 1.3.1** is in this repository (the `app/`, `core/` and `installer/` folders and their history) under the GNU General Public License, version 3. That stays so: you may still read, build, change and share that code under the GPLv3. A changed version must use its own name and its own icon. The name "TrimStab" and the app icon are not part of the licence. The 1.3.1 source works the trim with one set of hydrostatics; do not use it for a whole cargo.
 
 **From version 1.4.0, TrimStab is not open source.** The installers are free to download; the Pro unlock is sold on [captainmunar.com](https://captainmunar.com/trimstab/). The folders here are the 1.3.1 source, not the source of the newest installer.
 
