@@ -4,7 +4,7 @@
 
 This repository is the download page: the installers are under **Releases**.
 
-**Newest version: 1.6.1** (December 2026).
+**Newest version: 1.7.0** (January 2027).
 
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka). TrimStab was called Loadbook before version 1.2.0. Sister app: PassPlan (passage planning and bridge calculations).
 
@@ -16,7 +16,7 @@ Keywords: draft survey software, trim and stability, bulk carrier, hydrostatic t
 
 ### Download and install
 
-Windows 10 / 11: open **Releases** on the right and take `TrimStab-Setup-1.6.1.exe`. Double-click to install. Windows may show "Windows protected your PC" because the installer is new; press **More info**, then **Run anyway**.
+Windows 10 / 11: open **Releases** on the right and take `TrimStab-Setup-1.7.0.exe`. Double-click to install. Windows may show "Windows protected your PC" because the installer is new; press **More info**, then **Run anyway**.
 
 Install it over your old version. Your ships, settings and Pro stay; nothing to enter again. The file `SHA256.txt` next to the installer lets you check the download.
 
@@ -55,6 +55,11 @@ Design rationale: [Why TrimStab will not draw you a bending moment curve](https:
 4. **Show the working.** Calculated drafts to five decimals; every correction listed so it can be checked line by line against the surveyor's sheet.
 5. **Offline at sea.** Everything works without internet. Ship data stays on the computer.
 6. **A cross-check.** The class-approved loading computer and the approved booklets remain the official tools.
+
+### New in 1.7.0
+- **Draft survey:** a box for each density sample of the dock water; the survey uses the mean. Ballast and bunkers on board go into the deductibles with one press. Times commenced and completed and the surveyor's company on the print.
+- **Paste from Excel** reads the hydrostatic table by its headings. What cannot be read for certain is refused, with the line named. Displacement and TPC are compared before Save.
+- **Add a ship from the TrimStab ship form** shows what was read before the ship is added.
 
 ### New in 1.6.1
 - **Trim after a large weight is worked on the whole condition**, with the hydrostatics of the final draft: Cargo intake "For a trim", Trimming "Change of draft" and Arrival drafts.
