@@ -102,7 +102,7 @@ No calculation was changed.
 
 Every calculation in TrimStab is checked by tests: the draft survey, trimming and pours, stability and list, grain, water and drafts, and reading and saving ship data.
 
-**1050 tests: 1049 passed, 0 failed, 1 skipped.** They are run before every release; a release goes out only when none fails. 717 of them hold no ship's data. The other 333 check TrimStab against real ships' tables and surveys, and those data stay private.
+**1354 tests: 1353 passed, 0 failed, 1 skipped.** They are run before every release; a release goes out only when none fails. 963 of them hold no ship's data. The other 391 check TrimStab against real ships' tables and surveys, and those data stay private.
 
 The full report gives each textbook worked example with the book's figure and TrimStab's. They can be checked by hand with a calculator: [TEST-REPORT.md](docs/test-report/TEST-REPORT.md)
 
