@@ -30,11 +30,12 @@ Questions: hello@captainmunar.com
 
 ### What it does
 
-- **Draft survey**, initial, intermediate and final: corrections to the perpendiculars, quarter mean, first and second trim corrections, list correction, density correction, deductibles, constant, cargo figure. Second aft mark and keel plate thickness allowed for. Each survey prints on its own.
+- **Draft survey**, initial, intermediate and final: corrections to the perpendiculars, quarter mean, first and second trim corrections, list correction, density correction, deductibles, constant, cargo figure. Metres or feet and inches, several readings in a swell, several density samples with their mean. Second aft mark and keel plate thickness allowed for. Read back shows every figure in large text for the surveyor. With Pro: intermediate surveys, saved records, Compare with surveyor, each survey printed on its own, and the full report as PDF.
 - **Trimming**: final trimming in two holds by tonnage or from a required draft at the midship marks, a third hold already fixed, drafts after each pour; change of draft; target draft for the draft check (with belt error and sag expected).
 - **Cargo intake**: cargo to the limiting draft, shared hold by hold.
+- **Bunker ROB (Pro)**: fuel and fresh water on board after every port and passage, from your own daily consumption, and the LSMGO needed for the time inside an emission control area. Prints a bunker plan.
 - **Arrival drafts**: consumption on passage from the tanks chosen, ballast changes, arrival water density, draft limit.
-- **Grain stability**: the calculation guide for NCB Form 7 (with addendum 7-2) and AMSA 226, or the Grain Code; includes the condition of A 10.4, in force 1 January 2026. Worksheet as Excel, printout as PDF.
+- **Grain stability**: the calculation guide for NCB Form 7 (with addendum 7-2) and AMSA 226, or the Grain Code; includes the condition of A 10.4, in force 1 January 2026. Without a table of allowable moments: angle of heel and residual area. Worksheet as Excel, printout as PDF, and the figures printed into your own NCB or AMSA form file as a working copy.
 - **Stability (GM) (Pro)**: KG, free surface, GM against the IMO minimum, rolling period. **List**: weight or ballast to move across.
 - **Dock water allowance, air draft, ballast, ship's constant history, hydrostatics.**
 - **Ship in Excel**: save the ship, add a ship from Excel, blank ship form. **Backup and restore.**
