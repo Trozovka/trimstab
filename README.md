@@ -6,6 +6,8 @@ This repository is the download page: the installers are under **Releases**.
 
 **Newest version: 1.7.0** (January 2027).
 
+<img src="docs/what-it-does.png" width="520" alt="What TrimStab does: draft survey, cargo intake, trimming, arrival drafts, grain stability, GM, list, dock water allowance, air draft and hydrostatics for bulk carriers.">
+
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka). TrimStab was called Loadbook before version 1.2.0. Sister app: PassPlan (passage planning and bridge calculations).
 
 Keywords: draft survey software, trim and stability, bulk carrier, hydrostatic table, ship's constant, cargo calculation, grain stability, NCB Form 7, AMSA 226, dock water allowance, air draft, Chief Officer, offline, Windows.
